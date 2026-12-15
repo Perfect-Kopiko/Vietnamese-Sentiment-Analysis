@@ -26,6 +26,11 @@ wandb/
 data/processed/
 data/.cache/
 .cache/
+/delivery/
+/weights.sha256
+/reports/experiments/Phan_bien.md
+/reports/normalization/validation_review.csv
+~$*
 .pytest_cache/
 .pytest-tmp/
 /Vietnamese-Sentiment-Analysis-review*.zip
