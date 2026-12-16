@@ -1,0 +1,7 @@
+split,source,rows,negative,neutral,positive,duplicate_rows,median_words,p95_words,dictionary_changes
+train,neu,22463,3630,15936,2897,0,12.0,82.0,2954
+train,uit,11426,5325,458,5643,1,11.0,33.0,692
+validation,neu,3220,524,2279,417,0,12.0,83.0,425
+validation,uit,1583,705,73,805,0,11.0,31.0,86
+test,neu,6438,1046,4558,834,0,12.0,90.0,868
+test,uit,3166,1409,167,1590,0,11.0,34.0,175

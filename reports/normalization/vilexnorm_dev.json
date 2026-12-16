@@ -1,0 +1,8 @@
+{
+  "dev_pairs": 1050,
+  "train_pairs": 8372,
+  "exact_before": 0,
+  "exact_after": 208,
+  "fixed": 208,
+  "broken": 0
+}

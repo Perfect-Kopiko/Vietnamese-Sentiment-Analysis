@@ -1,0 +1,43 @@
+{
+  "model": ".cache/gte",
+  "data": "data\\raw",
+  "train_rows": 11426,
+  "batch_size": 16,
+  "device": "cpu",
+  "validation": {
+    "uit": {
+      "0": {
+        "precision": 0.9484848484848485,
+        "recall": 0.8879432624113475,
+        "f1-score": 0.9172161172161172,
+        "support": 705.0
+      },
+      "1": {
+        "precision": 0.3,
+        "recall": 0.7808219178082192,
+        "f1-score": 0.43346007604562736,
+        "support": 73.0
+      },
+      "2": {
+        "precision": 0.9645293315143247,
+        "recall": 0.8782608695652174,
+        "f1-score": 0.9193758127438232,
+        "support": 805.0
+      },
+      "accuracy": 0.8780795957043588,
+      "macro avg": {
+        "precision": 0.7376713933330578,
+        "recall": 0.8490086832615947,
+        "f1-score": 0.7566840020018559,
+        "support": 1583.0
+      },
+      "weighted avg": {
+        "precision": 0.9267390587813327,
+        "recall": 0.8780795957043588,
+        "f1-score": 0.896005987016722,
+        "support": 1583.0
+      },
+      "seconds": 32.2156415999998
+    }
+  }
+}

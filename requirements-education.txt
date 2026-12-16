@@ -1,0 +1,13 @@
+-r requirements.txt
+accelerate==1.16.0
+peft==0.22.0
+sentencepiece==0.2.3
+gradio==6.32.0
+numpy==2.3.4
+pandas==2.3.3
+datasets==5.2.0
+protobuf>=4
+openpyxl>=3.1
+python-pptx>=1
+python-docx>=1
+psutil>=6

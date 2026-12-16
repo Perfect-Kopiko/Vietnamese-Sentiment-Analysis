@@ -1,4 +1,4 @@
-"""Demo Gradio so sánh ba mô hình."""
+"""So sánh mô hình cảm xúc và phân tích phản hồi sinh viên theo chủ đề."""
 
 import os
 import sys
@@ -15,6 +15,7 @@ os.environ.setdefault("GRADIO_TEMP_DIR", str(ROOT / ".cache/gradio"))
 import gradio as gr
 
 from demo.inference_pipeline import InferencePipeline, MAX_TEXT_LENGTH, MODEL_NAMES
+from demo.education_ui import add_education
 
 EXAMPLES = {
     "Tích cực": "Thầy giảng bài rất dễ hiểu, nhiệt tình và tận tâm với sinh viên.",
@@ -56,11 +57,13 @@ def add_main_comparison(inference):
                     lambda value=sentence: value, outputs=text,
                     queue=False, api_visibility="private",
                 )
+    with gr.Tab("Ba mô hình ban đầu"):
         with gr.Row(elem_id="demo-actions"):
             normalize = gr.Checkbox(label="Bật chuẩn hóa Teencode / Nhiễu", value=False, scale=3)
             run = gr.Button("So sánh mô hình", variant="primary", scale=3)
             clear = gr.Button("Xóa", scale=1)
-    outputs = model_cards(inference)
+        outputs = model_cards(inference)
+    add_education(text)
 
     def predict(text, normalize_noise):
         try:
@@ -82,7 +85,7 @@ def create_app(inference=None):
     with gr.Blocks(title="Phân tích cảm xúc tiếng Việt", analytics_enabled=False) as app:
         with gr.Column(elem_id="demo-shell"):
             gr.HTML('<header class="hero"><h1>Phân tích cảm xúc tiếng Việt</h1>'
-                    '<p>So sánh kết quả dự đoán của ba mô hình.</p></header>')
+                    '<p>Phản hồi sinh viên · Khảo sát lớp học và diễn đàn đại học</p></header>')
             add_main_comparison(inference)
         app.queue(max_size=8, default_concurrency_limit=1)
     return app
